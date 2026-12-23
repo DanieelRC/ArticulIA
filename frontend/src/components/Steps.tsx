@@ -45,7 +45,7 @@ export function Steps({ pasos, activo, ms }: Props) {
           aria-expanded={abierto}
           onClick={() => setAbierto((v) => !v)}
         >
-          {abierto ? 'Ocultar bitácora' : 'Ver bitácora'} · {pasos.length} pasos
+          {abierto ? 'Ocultar bitácora' : 'Ver bitácora'} · {pasos.length} {pasos.length === 1 ? 'paso' : 'pasos'}
           {ms ? ` en ${seg(ms)}` : ''}
         </button>
       )}
