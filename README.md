@@ -7,6 +7,22 @@ Si no encuentra evidencia en el corpus, lo dice en lugar de inventar.
 
 > En desarrollo. Plan completo en [docs/PLAN.md](docs/PLAN.md).
 
+## Capturas
+
+![Respuesta con citas cotejadas y el artículo citado abierto](docs/capturas/06-articulo-citado.png)
+
+| Respuesta con citas | Sin evidencia en el corpus |
+| --- | --- |
+| ![Respuesta con citas](docs/capturas/04-respuesta-con-citas.png) | ![Abstención](docs/capturas/05-sin-evidencia.png) |
+
+| Portada | Móvil |
+| --- | --- |
+| ![Portada](docs/capturas/01-portada.png) | <img src="docs/capturas/08-movil-respuesta.png" alt="Respuesta en móvil" width="260"> |
+
+Las respuestas de las capturas son reales: las generó el agente (grok-build-0.1) durante la
+evaluación y la interfaz las muestra desde la caché de respuestas. Más capturas, incluida la
+[portada completa](docs/capturas/02-portada-completa.png), en [docs/capturas](docs/capturas).
+
 ## Desarrollo local
 
 ```bash
